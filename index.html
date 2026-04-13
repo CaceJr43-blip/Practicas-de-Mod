@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Compa del Martillo</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <i class="fa-solid fa-hammer"></i>
+        <h1>El Compa del Martillo</h1>
+    </div>
+
+    <input type="text" placeholder="🔍 Buscar... (visual)">
+
+    <nav>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#carrito">Carrito</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="overlay">
+        <h2>Construye como un PRO 🔨</h2>
+        <p>Herramientas de calidad profesional</p>
+        <a href="#catalogo" class="btn">Explorar</a>
+    </div>
+</section>
+
+<!-- FILTROS -->
+<section class="filtros">
+    <input type="radio" name="cat" id="todos" checked>
+    <input type="radio" name="cat" id="herramientas">
+    <input type="radio" name="cat" id="construccion">
+    <input type="radio" name="cat" id="electricidad">
+
+    <label for="todos">Todos</label>
+    <label for="herramientas">Herramientas</label>
+    <label for="construccion">Construcción</label>
+    <label for="electricidad">Electricidad</label>
+</section>
+
+<!-- CATALOGO -->
+<section id="catalogo" class="cards">
+
+    <div class="card herramientas">
+        <img src="https://images.unsplash.com/photo-1567016526105-22da7c13c3e7">
+        <h3>Martillo</h3>
+        <p>$10</p>
+        <button>Agregar</button>
+    </div>
+
+    <div class="card herramientas">
+        <img src="https://images.unsplash.com/photo-1581147036324-c0b3c2b6fbb0">
+        <h3>Taladro</h3>
+        <p>$50</p>
+        <button>Agregar</button>
+    </div>
+
+    <div class="card construccion">
+        <img src="https://images.unsplash.com/photo-1593642532973-d31b6557fa68">
+        <h3>Cemento</h3>
+        <p>$8</p>
+        <button>Agregar</button>
+    </div>
+
+    <div class="card electricidad">
+        <img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232">
+        <h3>Cable</h3>
+        <p>$12</p>
+        <button>Agregar</button>
+    </div>
+
+</section>
+
+<!-- CARRITO VISUAL -->
+<section id="carrito">
+    <h2>🛒 Carrito</h2>
+    <p>⚠️ Versión sin JavaScript (solo visual)</p>
+</section>
+
+<footer id="contacto">
+    <p><i class="fa-brands fa-facebook"></i> Facebook</p>
+    <p><i class="fa-brands fa-whatsapp"></i> WhatsApp</p>
+</footer>
+
+</body>
+</html>
